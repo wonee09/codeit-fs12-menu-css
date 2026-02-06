@@ -1,0 +1,44 @@
+      /* 여기에 CSS를 작성하세요! */
+
+      body {
+        margin: 0;
+        padding: 20px;
+      }
+
+      #cafe-header {
+        text-align: center;
+        padding: 20px;
+      }
+
+      .menu-section {
+        margin: 30px 0;
+      }
+
+      .menu-item {
+        margin: 15px 0;
+        padding: 10px;
+      }
+
+      .item-name {
+        font-size: 18px;
+      }
+
+      .item-price {
+        font-size: 16px;
+      }
+
+      .item-description {
+        font-size: 14px;
+      }
+
+      .best-badge {
+        display: inline-block;
+        padding: 3px 8px;
+        font-size: 12px;
+      }
+
+      #cafe-info {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+      }
